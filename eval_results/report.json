@@ -1,0 +1,90 @@
+{
+  "dataset": "dataset",
+  "n_images": 120,
+  "elapsed_seconds": 123.16,
+  "avg_ms_per_image": 1026.3,
+  "confusion_matrix": {
+    "tn": 59,
+    "fp": 1,
+    "fn": 0,
+    "tp": 60
+  },
+  "metrics": {
+    "accuracy": 0.9917,
+    "precision_fake": 0.9836,
+    "recall_fake": 1.0,
+    "f1_fake": 0.9917
+  },
+  "per_fake_type": {
+    "dose_tampered": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R5_DOSE_OUT_OF_RANGE": 10
+      }
+    },
+    "future_date": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R3_FUTURE_DATE": 10,
+        "R8_MISSING_SIGNATURE": 1
+      }
+    },
+    "missing_stamp_sign": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R7_MISSING_STAMP": 10,
+        "R8_MISSING_SIGNATURE": 4
+      }
+    },
+    "pasted_text_edit": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R10_TAMPERED_LINE_ANOMALY": 10,
+        "R6_UNKNOWN_MEDICINE": 5,
+        "R5_DOSE_OUT_OF_RANGE": 5
+      }
+    },
+    "stamp_mismatch": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R9_STAMP_MISMATCH": 10,
+        "R1_UNREGISTERED_DOCTOR": 1
+      }
+    },
+    "unregistered_reg_no": {
+      "total": 10,
+      "detected": 10,
+      "recall": 1.0,
+      "top_rules": {
+        "R1_UNREGISTERED_DOCTOR": 10,
+        "R9_STAMP_MISMATCH": 9,
+        "R5_DOSE_OUT_OF_RANGE": 1
+      }
+    }
+  },
+  "false_positive_rules": {
+    "R1_UNREGISTERED_DOCTOR": 1,
+    "R9_STAMP_MISMATCH": 1
+  },
+  "field_extraction_accuracy": {
+    "reg_no_exact": 0.975,
+    "date_exact": 0.9917,
+    "doctor_name_fuzzy_85": 1.0,
+    "medicine_name_recall": 1.0,
+    "medicine_dose_exact": 0.9916,
+    "stamp_presence_acc": 1.0,
+    "sign_presence_acc": 0.9917,
+    "stamp_reg_readable": 0.8364,
+    "stamp_reg_exact": 0.7818
+  }
+}

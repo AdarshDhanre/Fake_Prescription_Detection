@@ -1,0 +1,301 @@
+reg_no,doctor_name,qualification,clinic,address,phone
+MMC-51875,Dr. Sai Kulkarni,BAMS,Arogya Family Clinic,"290, Connaught Place, Lucknow 226001",9797309114
+MMC-68937,Dr. Aarav Pillai,"MBBS, DCH",Lotus Care Clinic,"213, Park Street, Hyderabad 500001",9556815188
+KMC-47696,Dr. Divya Nair,BAMS,Metro Health Clinic,"196, Indiranagar, Pune 411001",9616987168
+GMC-74360,Dr. Shreya Choudhary,"MBBS, MS",Heritage Family Clinic,"255, Koramangala, Lucknow 226001",9809320819
+TNMC-71609,Dr. Nikhil Bhat,"MBBS, MD (Medicine)",Heritage Health Clinic,"355, Indiranagar, Ahmedabad 380001",9848648876
+TNMC-36546,Dr. Priya Deshmukh,MBBS,Care Medical Clinic,"244, Model Town, Lucknow 226001",9875347787
+TNMC-83116,Dr. Aditya Joshi,"MBBS, MS",Lifeline Health Clinic,"362, Jayanagar, Ahmedabad 380001",9847267147
+KMC-22669,Dr. Amit Singh,"MBBS, MD (Medicine)",Lifeline Health Clinic,"10, Indiranagar, Delhi 110001",9981933190
+GMC-45197,Dr. Neha Nair,MBBS,Sunrise Family Clinic,"289, Nehru Marg, Bengaluru 560001",9792984162
+DMC-86812,Dr. Sneha Choudhary,"MBBS, DCH",Shanti Medical Clinic,"423, Nehru Marg, Jaipur 302001",9601610550
+MMC-76897,Dr. Ishaan Gupta,"MBBS, MS",Lifeline Care Clinic,"264, Indiranagar, Delhi 110001",9992298369
+KMC-70138,Dr. Rajesh Pillai,MBBS,MedPlus Family Clinic,"110, Shivaji Nagar, Mumbai 400001",9208073702
+UPMC-79459,Dr. Suresh Choudhary,"MBBS, MD (Medicine)",Wellness Medical Clinic,"149, Civil Lines, Kolkata 700001",9861642524
+TNMC-75221,Dr. Sunita Joshi,"MBBS, DCH",Wellness Care Clinic,"256, Indiranagar, Jaipur 302001",9188413301
+TNMC-94630,Dr. Meera Singh,BAMS,Greenview Medical Clinic,"190, Connaught Place, Mumbai 400001",9258983194
+GMC-84454,Dr. Suresh Menon,"MBBS, MS",Arogya Care Clinic,"77, Station Road, Jaipur 302001",9416210521
+GMC-51097,Dr. Diya Menon,MBBS,Metro Care Clinic,"143, Park Street, Bengaluru 560001",9106460013
+MMC-50621,Dr. Rohan Reddy,BAMS,Arogya Care Clinic,"409, Indiranagar, Pune 411001",9990659397
+TNMC-98594,Dr. Rohan Pillai,"MBBS, MS",Heritage Care Clinic,"159, Connaught Place, Kolkata 700001",9506045414
+TNMC-51796,Dr. Vivaan Agarwal,"MBBS, MS",City Health Clinic,"93, Banjara Hills, Delhi 110001",9110285940
+TNMC-85776,Dr. Karthik Mehta,"MBBS, DCH",Shanti Family Clinic,"407, Civil Lines, Hyderabad 500001",9322808864
+DMC-39917,Dr. Vivaan Sharma,"MBBS, MS",MedPlus Family Clinic,"145, Ring Road, Kolkata 700001",9291280845
+UPMC-78216,Dr. Kavya Verma,MBBS,Lotus Medical Clinic,"39, Nehru Marg, Ahmedabad 380001",9826538453
+KMC-57069,Dr. Divya Chatterjee,"MBBS, DCH",MedPlus Family Clinic,"169, Nehru Marg, Lucknow 226001",9262705860
+UPMC-32619,Dr. Reyansh Joshi,"MBBS, MS",MedPlus Care Clinic,"375, Jayanagar, Bengaluru 560001",9108394906
+TNMC-80645,Dr. Siddharth Choudhary,MBBS,Apollo Medical Clinic,"180, Koramangala, Kolkata 700001",9440932448
+KMC-56821,Dr. Karthik Malhotra,"MBBS, MD (Medicine)",Swasthya Health Clinic,"341, Indiranagar, Lucknow 226001",9658280258
+DMC-31487,Dr. Vivaan Reddy,BAMS,Lotus Health Clinic,"42, Ring Road, Pune 411001",9438299321
+KMC-73512,Dr. Sai Patel,"MBBS, DCH",Metro Care Clinic,"188, Indiranagar, Delhi 110001",9718835795
+MMC-19048,Dr. Reyansh Bhat,"MBBS, MS",Metro Medical Clinic,"176, Civil Lines, Bengaluru 560001",9885576523
+TNMC-38858,Dr. Neha Mehta,"MBBS, DCH",Heritage Family Clinic,"89, Indiranagar, Hyderabad 500001",9926451547
+KMC-29052,Dr. Diya Kulkarni,"MBBS, MS",Wellness Health Clinic,"160, Banjara Hills, Chennai 600001",9766085651
+UPMC-74839,Dr. Suresh Singh,"MBBS, MS",Lotus Care Clinic,"214, Jayanagar, Mumbai 400001",9204842599
+TNMC-72382,Dr. Ishaan Gupta,MBBS,Care Medical Clinic,"348, Connaught Place, Delhi 110001",9450378495
+MMC-82845,Dr. Amit Agarwal,MBBS,Apollo Medical Clinic,"122, Indiranagar, Pune 411001",9392419689
+GMC-27465,Dr. Sai Sharma,"MBBS, MS",Shanti Health Clinic,"291, Jayanagar, Bengaluru 560001",9837555597
+KMC-74004,Dr. Kavya Deshmukh,MBBS,Lotus Family Clinic,"21, Indiranagar, Bengaluru 560001",9547354864
+DMC-86250,Dr. Vihaan Singh,MBBS,Swasthya Care Clinic,"325, Station Road, Ahmedabad 380001",9889575552
+MMC-83668,Dr. Rahul Deshmukh,BAMS,MedPlus Family Clinic,"321, Nehru Marg, Delhi 110001",9073368828
+DMC-45478,Dr. Pranav Nair,BAMS,Lotus Care Clinic,"343, Civil Lines, Pune 411001",9898329822
+DMC-96111,Dr. Vihaan Pillai,MBBS,Metro Care Clinic,"81, Park Street, Bengaluru 560001",9852722022
+TNMC-94046,Dr. Pranav Agarwal,MBBS,Metro Medical Clinic,"196, Koramangala, Jaipur 302001",9176252807
+MMC-17624,Dr. Sai Mehta,BAMS,Heritage Care Clinic,"397, MG Road, Pune 411001",9283166323
+DMC-96720,Dr. Pranav Rao,"MBBS, MS",Wellness Family Clinic,"245, Connaught Place, Kolkata 700001",9534789713
+UPMC-35617,Dr. Rohan Patel,"MBBS, MS",Swasthya Medical Clinic,"98, Nehru Marg, Delhi 110001",9636082445
+TNMC-11248,Dr. Ishaan Choudhary,"MBBS, DCH",Apex Care Clinic,"259, Gandhi Nagar, Pune 411001",9128357699
+MMC-97821,Dr. Kavya Deshmukh,MBBS,Lifeline Family Clinic,"289, Connaught Place, Pune 411001",9881440190
+MMC-79158,Dr. Nandini Menon,MBBS,Shanti Family Clinic,"255, Koramangala, Lucknow 226001",9025201612
+GMC-43416,Dr. Vivaan Verma,MBBS,Greenview Health Clinic,"377, Gandhi Nagar, Pune 411001",9473573638
+KMC-64901,Dr. Aditya Bhat,"MBBS, MD (Medicine)",Arogya Medical Clinic,"106, Model Town, Ahmedabad 380001",9197967807
+DMC-60426,Dr. Aditya Choudhary,"MBBS, DCH",Greenview Medical Clinic,"133, Connaught Place, Chennai 600001",9854690598
+DMC-79517,Dr. Rohan Menon,"MBBS, MS",Greenview Medical Clinic,"48, Koramangala, Lucknow 226001",9276116603
+DMC-16699,Dr. Ananya Iyer,BAMS,Metro Care Clinic,"140, Gandhi Nagar, Delhi 110001",9038178057
+GMC-92638,Dr. Aditya Rao,"MBBS, DCH",Care Care Clinic,"96, Shivaji Nagar, Delhi 110001",9143049074
+MMC-81634,Dr. Siddharth Agarwal,BAMS,Arogya Medical Clinic,"429, MG Road, Ahmedabad 380001",9853867130
+MMC-64199,Dr. Ritu Agarwal,MBBS,Lifeline Medical Clinic,"131, Gandhi Nagar, Bengaluru 560001",9838564271
+MMC-55132,Dr. Arjun Nair,BAMS,Heritage Medical Clinic,"365, Gandhi Nagar, Ahmedabad 380001",9527812061
+UPMC-75276,Dr. Sunita Pillai,BAMS,Sunrise Care Clinic,"390, Shivaji Nagar, Delhi 110001",9904316349
+UPMC-85530,Dr. Rahul Joshi,BAMS,Care Health Clinic,"386, Gandhi Nagar, Pune 411001",9791372987
+MMC-18849,Dr. Karthik Sharma,BAMS,MedPlus Care Clinic,"218, Park Street, Bengaluru 560001",9079426079
+MMC-22613,Dr. Rajesh Gupta,"MBBS, DCH",Greenview Health Clinic,"150, Indiranagar, Kolkata 700001",9744796745
+DMC-23324,Dr. Vivaan Rao,"MBBS, MD (Medicine)",Swasthya Care Clinic,"125, Connaught Place, Kolkata 700001",9521362958
+TNMC-37219,Dr. Sneha Agarwal,BAMS,Shanti Care Clinic,"241, Nehru Marg, Pune 411001",9284093426
+UPMC-86082,Dr. Karthik Kumar,"MBBS, DCH",Lotus Family Clinic,"323, Park Street, Mumbai 400001",9098584638
+GMC-47430,Dr. Neha Mehta,"MBBS, DCH",MedPlus Medical Clinic,"225, Koramangala, Mumbai 400001",9669538965
+UPMC-13819,Dr. Sai Kulkarni,"MBBS, MD (Medicine)",Wellness Family Clinic,"211, Indiranagar, Lucknow 226001",9268350811
+MMC-38488,Dr. Shreya Reddy,"MBBS, DCH",Arogya Care Clinic,"330, Station Road, Jaipur 302001",9635401152
+TNMC-92226,Dr. Sunita Reddy,MBBS,Heritage Medical Clinic,"450, Indiranagar, Jaipur 302001",9592115327
+TNMC-23048,Dr. Deepa Nair,MBBS,Care Family Clinic,"42, Indiranagar, Kolkata 700001",9707751062
+TNMC-93924,Dr. Arjun Deshmukh,BAMS,MedPlus Medical Clinic,"65, Ring Road, Kolkata 700001",9202994461
+UPMC-39678,Dr. Pooja Patel,"MBBS, DCH",Apex Health Clinic,"403, Banjara Hills, Lucknow 226001",9456994398
+DMC-79149,Dr. Sunita Deshmukh,MBBS,MedPlus Care Clinic,"245, Park Street, Jaipur 302001",9643972584
+KMC-50801,Dr. Rohan Banerjee,"MBBS, MD (Medicine)",Care Medical Clinic,"314, Ring Road, Lucknow 226001",9515669796
+UPMC-23959,Dr. Pooja Singh,"MBBS, DCH",Arogya Care Clinic,"203, Ring Road, Lucknow 226001",9056547056
+TNMC-15769,Dr. Vivaan Kaur,"MBBS, MS",MedPlus Health Clinic,"404, Ring Road, Delhi 110001",9646440330
+MMC-39999,Dr. Rahul Verma,"MBBS, MS",Apex Family Clinic,"356, Banjara Hills, Delhi 110001",9889042163
+MMC-18757,Dr. Sai Patel,BAMS,Heritage Family Clinic,"80, Indiranagar, Mumbai 400001",9804658730
+TNMC-50846,Dr. Nikhil Deshmukh,BAMS,Wellness Family Clinic,"45, Indiranagar, Mumbai 400001",9967720412
+TNMC-35125,Dr. Diya Kumar,BAMS,Arogya Medical Clinic,"174, Gandhi Nagar, Hyderabad 500001",9401376156
+MMC-11315,Dr. Pooja Menon,MBBS,Metro Medical Clinic,"184, Park Street, Hyderabad 500001",9148818137
+GMC-55576,Dr. Karthik Iyer,"MBBS, MD (Medicine)",City Care Clinic,"209, Park Street, Delhi 110001",9975332571
+UPMC-88019,Dr. Karthik Banerjee,"MBBS, MS",Greenview Health Clinic,"186, Connaught Place, Jaipur 302001",9347042476
+UPMC-23546,Dr. Suresh Joshi,MBBS,Metro Family Clinic,"255, Ring Road, Delhi 110001",9442014613
+UPMC-36551,Dr. Aarav Sharma,"MBBS, MS",City Health Clinic,"58, Park Street, Pune 411001",9786589305
+UPMC-85472,Dr. Pranav Pillai,"MBBS, DCH",Swasthya Family Clinic,"330, Shivaji Nagar, Mumbai 400001",9553848856
+GMC-20602,Dr. Vivaan Singh,"MBBS, DCH",Apex Health Clinic,"30, Indiranagar, Lucknow 226001",9276151413
+TNMC-39564,Dr. Suresh Deshmukh,"MBBS, MD (Medicine)",Lifeline Health Clinic,"29, Jayanagar, Delhi 110001",9875262394
+DMC-50337,Dr. Deepa Joshi,"MBBS, DCH",Heritage Family Clinic,"231, Nehru Marg, Jaipur 302001",9166539899
+UPMC-74185,Dr. Ananya Gupta,"MBBS, MD (Medicine)",Swasthya Care Clinic,"55, Connaught Place, Jaipur 302001",9342172334
+GMC-63248,Dr. Divya Kumar,MBBS,Metro Care Clinic,"332, MG Road, Delhi 110001",9475168865
+TNMC-21994,Dr. Rohan Kaur,"MBBS, MS",Apollo Health Clinic,"76, Nehru Marg, Jaipur 302001",9595349404
+DMC-84153,Dr. Diya Bhat,"MBBS, MS",Lifeline Health Clinic,"75, Park Street, Jaipur 302001",9460261956
+GMC-10998,Dr. Aarav Patel,MBBS,Apex Health Clinic,"330, Ring Road, Mumbai 400001",9200700917
+MMC-36050,Dr. Nikhil Bhat,"MBBS, MD (Medicine)",City Health Clinic,"241, MG Road, Pune 411001",9304887781
+TNMC-62402,Dr. Arjun Reddy,"MBBS, MS",Shanti Medical Clinic,"52, Station Road, Pune 411001",9020383004
+MMC-92558,Dr. Suresh Sharma,MBBS,Metro Medical Clinic,"110, Model Town, Kolkata 700001",9716715529
+DMC-15883,Dr. Reyansh Nair,"MBBS, DCH",Lifeline Health Clinic,"370, Station Road, Jaipur 302001",9297705792
+GMC-91133,Dr. Siddharth Rao,BAMS,Heritage Health Clinic,"110, Indiranagar, Hyderabad 500001",9027186158
+MMC-27739,Dr. Sai Joshi,"MBBS, DCH",Apex Health Clinic,"251, Connaught Place, Kolkata 700001",9554850663
+KMC-22635,Dr. Shreya Bhat,"MBBS, DCH",Greenview Medical Clinic,"307, Indiranagar, Pune 411001",9348124172
+TNMC-44809,Dr. Rajesh Singh,"MBBS, DCH",Greenview Medical Clinic,"425, Gandhi Nagar, Jaipur 302001",9909208242
+UPMC-30284,Dr. Vivaan Joshi,"MBBS, MD (Medicine)",Shanti Medical Clinic,"124, Indiranagar, Jaipur 302001",9095060188
+GMC-97900,Dr. Nandini Sharma,"MBBS, MS",Apollo Care Clinic,"246, Koramangala, Delhi 110001",9013325269
+KMC-67289,Dr. Amit Chatterjee,"MBBS, DCH",MedPlus Medical Clinic,"212, Jayanagar, Ahmedabad 380001",9082196121
+DMC-79285,Dr. Neha Malhotra,MBBS,Lifeline Health Clinic,"95, Gandhi Nagar, Mumbai 400001",9386969534
+DMC-26576,Dr. Pranav Joshi,"MBBS, DCH",Heritage Care Clinic,"27, Station Road, Pune 411001",9351006371
+UPMC-72198,Dr. Arjun Chatterjee,MBBS,Wellness Care Clinic,"130, Shivaji Nagar, Hyderabad 500001",9516585098
+UPMC-63269,Dr. Vivaan Reddy,"MBBS, MS",Metro Medical Clinic,"208, Station Road, Delhi 110001",9030225021
+KMC-30755,Dr. Aarav Mehta,MBBS,Apollo Care Clinic,"80, Banjara Hills, Jaipur 302001",9418341908
+DMC-38068,Dr. Shreya Chatterjee,MBBS,Heritage Medical Clinic,"419, Gandhi Nagar, Pune 411001",9122238637
+GMC-70822,Dr. Pranav Malhotra,MBBS,Metro Health Clinic,"166, Gandhi Nagar, Pune 411001",9468542427
+TNMC-45251,Dr. Arjun Chatterjee,"MBBS, MD (Medicine)",Arogya Family Clinic,"140, Jayanagar, Chennai 600001",9766047139
+DMC-61284,Dr. Vihaan Pillai,"MBBS, MS",Sunrise Health Clinic,"304, Civil Lines, Chennai 600001",9570960564
+UPMC-38840,Dr. Rajesh Rao,BAMS,Lifeline Medical Clinic,"288, Connaught Place, Kolkata 700001",9771099644
+KMC-62365,Dr. Sneha Verma,"MBBS, MD (Medicine)",Lifeline Medical Clinic,"170, Civil Lines, Mumbai 400001",9832660756
+GMC-87684,Dr. Ritu Mehta,MBBS,Shanti Care Clinic,"39, Indiranagar, Jaipur 302001",9882039622
+MMC-86116,Dr. Nandini Singh,BAMS,Sunrise Medical Clinic,"264, Station Road, Lucknow 226001",9100989760
+MMC-33077,Dr. Karthik Iyer,MBBS,Heritage Family Clinic,"54, Shivaji Nagar, Mumbai 400001",9692984427
+GMC-28800,Dr. Vihaan Kaur,"MBBS, DCH",Swasthya Medical Clinic,"447, Park Street, Chennai 600001",9317746643
+DMC-92319,Dr. Suresh Reddy,"MBBS, DCH",Swasthya Family Clinic,"239, Banjara Hills, Ahmedabad 380001",9214153447
+UPMC-89190,Dr. Shreya Kumar,"MBBS, MD (Medicine)",Lotus Care Clinic,"42, Koramangala, Bengaluru 560001",9990332126
+UPMC-61920,Dr. Sunita Menon,"MBBS, MD (Medicine)",Apex Medical Clinic,"437, Station Road, Ahmedabad 380001",9383129471
+KMC-97136,Dr. Vivaan Pillai,"MBBS, MD (Medicine)",Lotus Care Clinic,"325, Gandhi Nagar, Bengaluru 560001",9074256579
+GMC-34824,Dr. Ishaan Reddy,"MBBS, DCH",Swasthya Family Clinic,"161, Ring Road, Hyderabad 500001",9260645011
+KMC-59126,Dr. Priya Singh,MBBS,Heritage Family Clinic,"439, Shivaji Nagar, Pune 411001",9845007485
+MMC-47262,Dr. Rohan Sharma,MBBS,City Medical Clinic,"419, Model Town, Delhi 110001",9560408378
+UPMC-19393,Dr. Meera Chatterjee,BAMS,Shanti Health Clinic,"46, MG Road, Mumbai 400001",9195444615
+MMC-56505,Dr. Pranav Mehta,"MBBS, MD (Medicine)",Arogya Medical Clinic,"35, Shivaji Nagar, Delhi 110001",9254909218
+UPMC-76065,Dr. Vihaan Joshi,BAMS,Arogya Care Clinic,"48, Model Town, Hyderabad 500001",9423733697
+GMC-51795,Dr. Sai Singh,BAMS,Sunrise Care Clinic,"147, Indiranagar, Bengaluru 560001",9448059498
+MMC-59613,Dr. Pooja Mehta,BAMS,Heritage Care Clinic,"393, Model Town, Kolkata 700001",9252845618
+TNMC-38096,Dr. Ananya Sharma,"MBBS, MS",Shanti Health Clinic,"200, Indiranagar, Hyderabad 500001",9506942669
+GMC-96235,Dr. Rohan Chatterjee,"MBBS, MS",Lotus Medical Clinic,"48, Indiranagar, Hyderabad 500001",9914307477
+TNMC-60578,Dr. Amit Pillai,BAMS,MedPlus Family Clinic,"47, Koramangala, Lucknow 226001",9044186134
+MMC-65841,Dr. Kavya Singh,"MBBS, MD (Medicine)",Apollo Care Clinic,"430, Banjara Hills, Hyderabad 500001",9546180756
+TNMC-79660,Dr. Rohan Bhat,"MBBS, MD (Medicine)",Swasthya Care Clinic,"214, Park Street, Kolkata 700001",9122028485
+DMC-97698,Dr. Meera Agarwal,MBBS,Greenview Medical Clinic,"330, Indiranagar, Pune 411001",9978176887
+GMC-43247,Dr. Shreya Pillai,MBBS,Lifeline Family Clinic,"341, Ring Road, Jaipur 302001",9575660554
+UPMC-79367,Dr. Amit Pillai,"MBBS, DCH",Lifeline Health Clinic,"289, Jayanagar, Jaipur 302001",9785316244
+GMC-69686,Dr. Arjun Bhat,"MBBS, DCH",Metro Medical Clinic,"334, Park Street, Kolkata 700001",9032019172
+DMC-90880,Dr. Vihaan Rao,"MBBS, MS",Lifeline Care Clinic,"170, Koramangala, Mumbai 400001",9077785457
+GMC-21455,Dr. Vivaan Reddy,"MBBS, DCH",Arogya Medical Clinic,"119, Jayanagar, Lucknow 226001",9832717451
+UPMC-46035,Dr. Suresh Gupta,MBBS,Apollo Care Clinic,"116, Indiranagar, Lucknow 226001",9873667471
+KMC-71269,Dr. Amit Nair,"MBBS, MD (Medicine)",Apollo Medical Clinic,"199, Gandhi Nagar, Chennai 600001",9877132744
+MMC-48767,Dr. Rajesh Verma,BAMS,Greenview Family Clinic,"98, Koramangala, Chennai 600001",9243143359
+MMC-77085,Dr. Suresh Choudhary,MBBS,Lotus Care Clinic,"180, Model Town, Lucknow 226001",9744158662
+UPMC-71784,Dr. Arjun Nair,"MBBS, MS",Swasthya Medical Clinic,"422, Jayanagar, Mumbai 400001",9426511626
+GMC-54479,Dr. Vikram Mehta,BAMS,Apex Health Clinic,"251, Model Town, Bengaluru 560001",9105286594
+TNMC-12577,Dr. Kavya Mehta,MBBS,Heritage Medical Clinic,"19, Connaught Place, Mumbai 400001",9071465557
+DMC-32223,Dr. Suresh Deshmukh,BAMS,MedPlus Medical Clinic,"396, Gandhi Nagar, Mumbai 400001",9265490898
+DMC-38819,Dr. Vikram Choudhary,"MBBS, MS",City Health Clinic,"442, Model Town, Pune 411001",9906192275
+KMC-40590,Dr. Meera Joshi,BAMS,Heritage Medical Clinic,"155, Indiranagar, Chennai 600001",9445199559
+UPMC-34932,Dr. Siddharth Banerjee,BAMS,Apollo Family Clinic,"398, Jayanagar, Mumbai 400001",9361387303
+TNMC-57752,Dr. Nikhil Singh,BAMS,Care Care Clinic,"277, Model Town, Ahmedabad 380001",9605183761
+DMC-54773,Dr. Vikram Menon,BAMS,Greenview Medical Clinic,"252, Ring Road, Pune 411001",9370730809
+MMC-80485,Dr. Ritu Iyer,"MBBS, DCH",Lifeline Medical Clinic,"225, Park Street, Bengaluru 560001",9452743680
+KMC-36969,Dr. Rohan Verma,"MBBS, MS",Swasthya Health Clinic,"90, Civil Lines, Ahmedabad 380001",9142251521
+TNMC-94699,Dr. Meera Bhat,"MBBS, DCH",Lifeline Care Clinic,"218, MG Road, Bengaluru 560001",9581885893
+GMC-38737,Dr. Siddharth Menon,BAMS,Swasthya Health Clinic,"253, MG Road, Ahmedabad 380001",9913175706
+MMC-25629,Dr. Shreya Banerjee,"MBBS, DCH",Apex Family Clinic,"165, Park Street, Kolkata 700001",9797837689
+UPMC-25587,Dr. Divya Kumar,"MBBS, DCH",Swasthya Health Clinic,"158, Gandhi Nagar, Hyderabad 500001",9365966026
+UPMC-81833,Dr. Vikram Kumar,"MBBS, MS",Metro Family Clinic,"61, Ring Road, Chennai 600001",9477333743
+TNMC-97683,Dr. Ritu Pillai,"MBBS, MD (Medicine)",Care Care Clinic,"211, Station Road, Chennai 600001",9811833178
+DMC-16852,Dr. Kavya Joshi,MBBS,Lotus Care Clinic,"67, Ring Road, Lucknow 226001",9321687078
+UPMC-47664,Dr. Ananya Kaur,"MBBS, MD (Medicine)",Heritage Health Clinic,"128, Civil Lines, Ahmedabad 380001",9751272555
+UPMC-99085,Dr. Deepa Gupta,MBBS,Lifeline Care Clinic,"75, Jayanagar, Ahmedabad 380001",9600120266
+DMC-68033,Dr. Divya Rao,"MBBS, DCH",Lifeline Family Clinic,"228, Banjara Hills, Kolkata 700001",9716973164
+GMC-84394,Dr. Sai Menon,BAMS,Lotus Care Clinic,"326, Connaught Place, Mumbai 400001",9937974962
+DMC-49834,Dr. Neha Chatterjee,BAMS,Care Health Clinic,"238, Station Road, Chennai 600001",9848078269
+KMC-56992,Dr. Aditya Joshi,"MBBS, MD (Medicine)",Arogya Family Clinic,"162, MG Road, Chennai 600001",9252196076
+DMC-80114,Dr. Deepa Gupta,"MBBS, MD (Medicine)",Sunrise Health Clinic,"33, Park Street, Lucknow 226001",9708761375
+MMC-43124,Dr. Pranav Kaur,BAMS,Apollo Family Clinic,"348, Gandhi Nagar, Bengaluru 560001",9624921707
+GMC-76224,Dr. Pranav Joshi,"MBBS, MS",Swasthya Care Clinic,"354, Connaught Place, Lucknow 226001",9284522250
+UPMC-43683,Dr. Rajesh Gupta,MBBS,Apex Family Clinic,"427, MG Road, Kolkata 700001",9434381721
+TNMC-81367,Dr. Amit Banerjee,BAMS,Greenview Care Clinic,"273, Station Road, Kolkata 700001",9621048103
+KMC-34333,Dr. Priya Bhat,BAMS,Lifeline Care Clinic,"29, MG Road, Hyderabad 500001",9502977574
+GMC-79804,Dr. Ishaan Agarwal,MBBS,Care Health Clinic,"268, Station Road, Mumbai 400001",9023209306
+KMC-45090,Dr. Pranav Bhat,MBBS,Wellness Medical Clinic,"409, Civil Lines, Ahmedabad 380001",9287204533
+MMC-62569,Dr. Rohan Choudhary,BAMS,Apollo Care Clinic,"111, Nehru Marg, Chennai 600001",9760012120
+UPMC-59708,Dr. Ritu Singh,MBBS,Wellness Health Clinic,"181, Banjara Hills, Pune 411001",9328250701
+KMC-63634,Dr. Pooja Kumar,"MBBS, DCH",Apollo Medical Clinic,"191, Jayanagar, Kolkata 700001",9249138114
+UPMC-60182,Dr. Rahul Verma,"MBBS, MD (Medicine)",Wellness Care Clinic,"395, Koramangala, Jaipur 302001",9327163392
+GMC-53061,Dr. Sai Verma,MBBS,Wellness Care Clinic,"104, Park Street, Lucknow 226001",9421431357
+UPMC-71870,Dr. Nikhil Reddy,MBBS,Greenview Medical Clinic,"240, Jayanagar, Pune 411001",9999619530
+GMC-54538,Dr. Pooja Nair,MBBS,Apex Health Clinic,"408, Station Road, Delhi 110001",9687285401
+UPMC-52024,Dr. Sunita Kumar,"MBBS, MD (Medicine)",Apollo Family Clinic,"47, Connaught Place, Delhi 110001",9211684455
+GMC-92004,Dr. Ananya Chatterjee,MBBS,Arogya Care Clinic,"37, Koramangala, Ahmedabad 380001",9340983943
+UPMC-87325,Dr. Sneha Banerjee,MBBS,Heritage Health Clinic,"11, Indiranagar, Lucknow 226001",9014784992
+MMC-48345,Dr. Vivaan Joshi,BAMS,Apollo Health Clinic,"355, Nehru Marg, Pune 411001",9501919652
+MMC-15497,Dr. Vikram Chatterjee,"MBBS, MS",Shanti Care Clinic,"11, Nehru Marg, Bengaluru 560001",9407641524
+GMC-72122,Dr. Divya Sharma,"MBBS, MS",City Medical Clinic,"178, Civil Lines, Kolkata 700001",9200110875
+DMC-15674,Dr. Pranav Sharma,MBBS,Swasthya Health Clinic,"363, Nehru Marg, Pune 411001",9791017271
+TNMC-32106,Dr. Karthik Joshi,"MBBS, MS",Heritage Care Clinic,"399, MG Road, Lucknow 226001",9452931313
+GMC-13989,Dr. Aarav Kaur,"MBBS, MD (Medicine)",Shanti Care Clinic,"29, Shivaji Nagar, Chennai 600001",9818695360
+TNMC-61493,Dr. Rohan Rao,"MBBS, MD (Medicine)",Heritage Care Clinic,"380, Model Town, Lucknow 226001",9656799517
+GMC-45984,Dr. Deepa Joshi,"MBBS, MD (Medicine)",Apex Medical Clinic,"380, MG Road, Delhi 110001",9772575509
+MMC-14221,Dr. Vikram Verma,"MBBS, MD (Medicine)",Metro Care Clinic,"304, Nehru Marg, Chennai 600001",9529750777
+DMC-87610,Dr. Diya Deshmukh,MBBS,Sunrise Health Clinic,"386, Nehru Marg, Chennai 600001",9815964103
+UPMC-45706,Dr. Aditya Bhat,"MBBS, MS",Apollo Medical Clinic,"293, Shivaji Nagar, Bengaluru 560001",9085690363
+KMC-58134,Dr. Priya Singh,"MBBS, MD (Medicine)",Lotus Family Clinic,"182, Jayanagar, Jaipur 302001",9721305161
+TNMC-70376,Dr. Ritu Gupta,MBBS,Sunrise Medical Clinic,"178, Station Road, Kolkata 700001",9703369965
+DMC-77983,Dr. Shreya Joshi,BAMS,Wellness Medical Clinic,"227, Koramangala, Ahmedabad 380001",9583427556
+MMC-99956,Dr. Suresh Deshmukh,BAMS,Shanti Health Clinic,"118, Indiranagar, Bengaluru 560001",9296131785
+UPMC-73684,Dr. Arjun Verma,"MBBS, MS",Wellness Care Clinic,"70, Koramangala, Lucknow 226001",9847855228
+KMC-34630,Dr. Meera Menon,BAMS,Arogya Medical Clinic,"81, Civil Lines, Bengaluru 560001",9931095117
+GMC-11484,Dr. Karthik Kumar,"MBBS, DCH",Heritage Care Clinic,"52, Civil Lines, Bengaluru 560001",9214461343
+UPMC-99634,Dr. Kavya Kaur,BAMS,Shanti Care Clinic,"405, Shivaji Nagar, Chennai 600001",9620554895
+GMC-64733,Dr. Diya Chatterjee,"MBBS, MD (Medicine)",Wellness Medical Clinic,"208, Station Road, Jaipur 302001",9625896649
+UPMC-51271,Dr. Aarav Kumar,MBBS,City Care Clinic,"383, Park Street, Hyderabad 500001",9936863678
+MMC-16644,Dr. Deepa Joshi,MBBS,Lifeline Medical Clinic,"299, Civil Lines, Pune 411001",9485268188
+UPMC-20937,Dr. Karthik Sharma,"MBBS, DCH",Lotus Care Clinic,"325, Indiranagar, Delhi 110001",9110052490
+MMC-71396,Dr. Kavya Reddy,"MBBS, MS",Swasthya Medical Clinic,"134, MG Road, Lucknow 226001",9924108040
+KMC-74069,Dr. Priya Joshi,"MBBS, MS",Apex Family Clinic,"258, Station Road, Mumbai 400001",9964678318
+KMC-57180,Dr. Vikram Kaur,MBBS,Metro Care Clinic,"13, Gandhi Nagar, Hyderabad 500001",9544121174
+MMC-58415,Dr. Kavya Deshmukh,"MBBS, MS",MedPlus Medical Clinic,"154, Gandhi Nagar, Mumbai 400001",9046879011
+DMC-51284,Dr. Sai Pillai,"MBBS, MS",Lifeline Family Clinic,"356, Park Street, Lucknow 226001",9864026718
+UPMC-64543,Dr. Ananya Patel,"MBBS, DCH",Apex Care Clinic,"229, Banjara Hills, Lucknow 226001",9030748991
+GMC-74080,Dr. Meera Patel,MBBS,Care Care Clinic,"220, Ring Road, Chennai 600001",9986584619
+KMC-75508,Dr. Amit Deshmukh,BAMS,Apollo Medical Clinic,"246, Koramangala, Bengaluru 560001",9538129634
+TNMC-63241,Dr. Ritu Sharma,"MBBS, MS",Care Health Clinic,"272, Civil Lines, Chennai 600001",9124157438
+UPMC-98459,Dr. Aditya Rao,"MBBS, MD (Medicine)",Heritage Family Clinic,"219, Banjara Hills, Mumbai 400001",9834190327
+MMC-86623,Dr. Nikhil Bhat,"MBBS, MD (Medicine)",Apex Care Clinic,"444, Shivaji Nagar, Hyderabad 500001",9298968670
+DMC-95828,Dr. Ritu Deshmukh,"MBBS, MD (Medicine)",Swasthya Family Clinic,"197, Indiranagar, Mumbai 400001",9554081950
+TNMC-39955,Dr. Rahul Menon,"MBBS, MD (Medicine)",City Health Clinic,"114, Station Road, Delhi 110001",9709057471
+GMC-65254,Dr. Sunita Agarwal,"MBBS, MD (Medicine)",Apollo Care Clinic,"335, Jayanagar, Lucknow 226001",9850934230
+KMC-12458,Dr. Kavya Joshi,MBBS,MedPlus Family Clinic,"193, Banjara Hills, Hyderabad 500001",9284631212
+TNMC-98118,Dr. Ishaan Menon,"MBBS, MD (Medicine)",Shanti Medical Clinic,"34, Station Road, Ahmedabad 380001",9177446512
+UPMC-34112,Dr. Siddharth Mehta,"MBBS, DCH",Arogya Health Clinic,"53, Indiranagar, Jaipur 302001",9362184155
+KMC-77565,Dr. Deepa Sharma,BAMS,Care Medical Clinic,"410, Jayanagar, Bengaluru 560001",9232456505
+KMC-38881,Dr. Ananya Joshi,"MBBS, MD (Medicine)",Sunrise Medical Clinic,"399, Gandhi Nagar, Delhi 110001",9014129432
+UPMC-22044,Dr. Priya Deshmukh,"MBBS, MS",Greenview Family Clinic,"108, Connaught Place, Pune 411001",9382328377
+KMC-75734,Dr. Pooja Verma,MBBS,Wellness Medical Clinic,"84, Gandhi Nagar, Jaipur 302001",9284980730
+KMC-67047,Dr. Kavya Iyer,"MBBS, MD (Medicine)",Arogya Health Clinic,"185, Banjara Hills, Hyderabad 500001",9085547908
+KMC-56741,Dr. Ananya Kulkarni,"MBBS, MD (Medicine)",MedPlus Medical Clinic,"308, Model Town, Lucknow 226001",9084164413
+DMC-11657,Dr. Nandini Singh,"MBBS, MS",Lotus Medical Clinic,"141, Civil Lines, Kolkata 700001",9048896178
+KMC-15004,Dr. Diya Patel,BAMS,Metro Family Clinic,"221, Ring Road, Mumbai 400001",9426817353
+MMC-60308,Dr. Sai Kumar,"MBBS, MS",Arogya Health Clinic,"396, Model Town, Delhi 110001",9506021331
+MMC-24154,Dr. Ananya Mehta,"MBBS, MS",Arogya Care Clinic,"381, Banjara Hills, Pune 411001",9971816473
+DMC-11361,Dr. Shreya Banerjee,"MBBS, MS",City Medical Clinic,"369, Koramangala, Lucknow 226001",9444653705
+MMC-11085,Dr. Ritu Nair,MBBS,Apollo Medical Clinic,"391, Connaught Place, Lucknow 226001",9141232501
+UPMC-71447,Dr. Vikram Chatterjee,"MBBS, MD (Medicine)",Apex Family Clinic,"109, Jayanagar, Hyderabad 500001",9687648076
+UPMC-19864,Dr. Vikram Joshi,"MBBS, MD (Medicine)",Care Family Clinic,"346, Model Town, Ahmedabad 380001",9941655728
+KMC-46419,Dr. Ishaan Malhotra,"MBBS, DCH",Lotus Family Clinic,"204, Model Town, Ahmedabad 380001",9344881023
+GMC-38843,Dr. Neha Pillai,MBBS,Lotus Family Clinic,"419, Ring Road, Hyderabad 500001",9446443329
+KMC-39105,Dr. Vivaan Kulkarni,MBBS,Metro Care Clinic,"437, Model Town, Delhi 110001",9735720710
+MMC-95404,Dr. Suresh Malhotra,"MBBS, MD (Medicine)",Lifeline Health Clinic,"407, MG Road, Hyderabad 500001",9461866941
+KMC-55773,Dr. Amit Chatterjee,"MBBS, DCH",Greenview Medical Clinic,"168, Banjara Hills, Pune 411001",9264088621
+UPMC-51118,Dr. Sneha Bhat,"MBBS, DCH",Swasthya Health Clinic,"337, Indiranagar, Bengaluru 560001",9462210229
+GMC-54766,Dr. Neha Patel,MBBS,MedPlus Medical Clinic,"135, Gandhi Nagar, Jaipur 302001",9594893549
+MMC-49623,Dr. Sunita Pillai,"MBBS, MS",Wellness Care Clinic,"113, Gandhi Nagar, Jaipur 302001",9436318476
+UPMC-98233,Dr. Ananya Iyer,"MBBS, MS",Arogya Health Clinic,"396, Koramangala, Pune 411001",9818190637
+UPMC-74562,Dr. Rohan Patel,"MBBS, DCH",Wellness Care Clinic,"199, Civil Lines, Bengaluru 560001",9493354556
+DMC-10767,Dr. Divya Rao,"MBBS, MD (Medicine)",Lifeline Care Clinic,"427, Banjara Hills, Pune 411001",9260293258
+DMC-81497,Dr. Meera Reddy,"MBBS, MS",City Care Clinic,"343, Gandhi Nagar, Jaipur 302001",9864642894
+DMC-86013,Dr. Ishaan Kulkarni,"MBBS, MD (Medicine)",MedPlus Medical Clinic,"226, Gandhi Nagar, Kolkata 700001",9022920029
+GMC-73200,Dr. Reyansh Gupta,"MBBS, MS",Lifeline Care Clinic,"366, Park Street, Mumbai 400001",9210377859
+TNMC-42506,Dr. Nikhil Kumar,MBBS,Care Health Clinic,"346, Indiranagar, Delhi 110001",9158468350
+KMC-11644,Dr. Sunita Patel,BAMS,Lifeline Medical Clinic,"76, Park Street, Pune 411001",9068630374
+UPMC-81651,Dr. Ananya Gupta,"MBBS, MD (Medicine)",MedPlus Health Clinic,"196, Banjara Hills, Mumbai 400001",9813417031
+DMC-64880,Dr. Nikhil Joshi,BAMS,Heritage Medical Clinic,"259, Banjara Hills, Bengaluru 560001",9603085763
+DMC-71418,Dr. Pooja Mehta,"MBBS, DCH",MedPlus Family Clinic,"86, Koramangala, Mumbai 400001",9524132483
+KMC-16841,Dr. Divya Choudhary,"MBBS, MD (Medicine)",Metro Medical Clinic,"58, Ring Road, Chennai 600001",9468278255
+KMC-15061,Dr. Pooja Kulkarni,"MBBS, DCH",City Family Clinic,"20, Shivaji Nagar, Chennai 600001",9024094407
+KMC-22731,Dr. Reyansh Rao,BAMS,Lifeline Care Clinic,"173, Model Town, Delhi 110001",9050171417
+TNMC-53823,Dr. Aditya Patel,"MBBS, MS",Metro Care Clinic,"185, Ring Road, Bengaluru 560001",9269416837
+MMC-80151,Dr. Vikram Menon,"MBBS, DCH",Metro Medical Clinic,"174, Jayanagar, Jaipur 302001",9729958470
+DMC-67025,Dr. Meera Joshi,"MBBS, MD (Medicine)",Swasthya Medical Clinic,"180, Shivaji Nagar, Chennai 600001",9155760496
+KMC-33297,Dr. Pranav Kumar,"MBBS, MS",Apollo Care Clinic,"302, Shivaji Nagar, Delhi 110001",9747277859
+DMC-29243,Dr. Nikhil Singh,BAMS,Apex Care Clinic,"349, Jayanagar, Delhi 110001",9835084723
+GMC-70080,Dr. Vikram Pillai,"MBBS, MD (Medicine)",Heritage Care Clinic,"126, Park Street, Pune 411001",9312559022
+DMC-84900,Dr. Pranav Bhat,"MBBS, DCH",Arogya Family Clinic,"185, Civil Lines, Kolkata 700001",9554722567
+DMC-21181,Dr. Nandini Choudhary,"MBBS, DCH",Heritage Health Clinic,"76, Connaught Place, Delhi 110001",9502993351
+TNMC-73109,Dr. Ritu Agarwal,"MBBS, DCH",Metro Care Clinic,"178, Connaught Place, Kolkata 700001",9001853976
+GMC-89585,Dr. Reyansh Reddy,BAMS,Apollo Health Clinic,"248, Banjara Hills, Bengaluru 560001",9931531130
+KMC-71251,Dr. Sai Bhat,BAMS,Shanti Care Clinic,"68, MG Road, Kolkata 700001",9066233455
+MMC-34390,Dr. Nandini Iyer,MBBS,City Health Clinic,"137, Gandhi Nagar, Bengaluru 560001",9570874074
+MMC-68279,Dr. Ishaan Iyer,BAMS,Wellness Care Clinic,"83, Nehru Marg, Ahmedabad 380001",9973312196
+MMC-19993,Dr. Amit Deshmukh,MBBS,Metro Care Clinic,"217, Ring Road, Ahmedabad 380001",9688547067
+TNMC-77413,Dr. Vivaan Mehta,"MBBS, DCH",Shanti Care Clinic,"282, MG Road, Delhi 110001",9034997625
+TNMC-94254,Dr. Rohan Mehta,MBBS,Lifeline Care Clinic,"375, Indiranagar, Mumbai 400001",9572162436
+UPMC-62695,Dr. Divya Deshmukh,"MBBS, MS",City Family Clinic,"350, Koramangala, Mumbai 400001",9672820472
+GMC-18357,Dr. Nandini Bhat,"MBBS, DCH",Swasthya Health Clinic,"305, Connaught Place, Hyderabad 500001",9972463767
+DMC-68125,Dr. Kavya Rao,MBBS,Metro Medical Clinic,"253, Gandhi Nagar, Ahmedabad 380001",9092264103
+UPMC-53202,Dr. Reyansh Bhat,MBBS,Metro Medical Clinic,"191, Civil Lines, Pune 411001",9838208011
+UPMC-96580,Dr. Nikhil Mehta,MBBS,Heritage Health Clinic,"391, Ring Road, Kolkata 700001",9308280886
+KMC-27706,Dr. Rohan Reddy,"MBBS, MS",Wellness Family Clinic,"423, Jayanagar, Hyderabad 500001",9523180698
+KMC-17622,Dr. Ishaan Kulkarni,"MBBS, DCH",Metro Medical Clinic,"213, Station Road, Mumbai 400001",9766752590
+TNMC-22544,Dr. Pranav Pillai,"MBBS, DCH",Metro Health Clinic,"409, Ring Road, Delhi 110001",9776311551
+DMC-59493,Dr. Nikhil Banerjee,"MBBS, MS",Shanti Care Clinic,"125, Koramangala, Hyderabad 500001",9795229077
+TNMC-71761,Dr. Karthik Agarwal,BAMS,Metro Medical Clinic,"212, Gandhi Nagar, Mumbai 400001",9053454711
+MMC-93754,Dr. Arjun Iyer,"MBBS, MS",Swasthya Family Clinic,"433, Civil Lines, Hyderabad 500001",9073542120
+GMC-15982,Dr. Suresh Rao,"MBBS, MD (Medicine)",Wellness Medical Clinic,"329, Model Town, Delhi 110001",9670744018
+TNMC-81043,Dr. Kavya Menon,"MBBS, DCH",Care Medical Clinic,"348, Model Town, Lucknow 226001",9400949238
+UPMC-91727,Dr. Divya Singh,"MBBS, DCH",Shanti Medical Clinic,"40, Civil Lines, Chennai 600001",9016487287
+GMC-12561,Dr. Vihaan Mehta,BAMS,Wellness Care Clinic,"183, Indiranagar, Kolkata 700001",9085295415
+DMC-94836,Dr. Divya Deshmukh,MBBS,Apex Medical Clinic,"51, MG Road, Ahmedabad 380001",9239320711
+TNMC-61372,Dr. Ananya Chatterjee,"MBBS, MS",Lifeline Medical Clinic,"231, MG Road, Kolkata 700001",9394060804
+UPMC-94239,Dr. Arjun Chatterjee,BAMS,City Medical Clinic,"389, Model Town, Pune 411001",9827581478
+DMC-91410,Dr. Priya Nair,"MBBS, MS",Heritage Family Clinic,"234, Civil Lines, Ahmedabad 380001",9959350351
+TNMC-97741,Dr. Sai Sharma,BAMS,Apex Care Clinic,"263, Koramangala, Jaipur 302001",9115856052

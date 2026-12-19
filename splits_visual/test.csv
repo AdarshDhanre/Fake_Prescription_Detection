@@ -1,0 +1,14 @@
+file,label,fake_type,doctor,reg_no,date,medicines,orig_reg_no,orig_date,stamp_reg_no,stamp_present,sign_present,tampered_detail
+real/real_00003.png,real,none,Dr. Pranav Agarwal,TNMC-94046,06/11/2026,Omeprazole 25mg; Metformin 625mg; Pantoprazole 40mg,TNMC-94046,06/11/2026,TNMC-94046,1,1,
+real/real_00017.png,real,none,Dr. Neha Nair,GMC-45197,01/10/2026,Tramadol 50mg; Alprazolam 1mg; Metformin 625mg; Ibuprofen 200mg,GMC-45197,01/10/2026,GMC-45197,1,1,
+real/real_00019.png,real,none,Dr. Vikram Chatterjee,MMC-15497,03/10/2026,Ibuprofen 400mg; Amlodipine 6.25mg; Alprazolam 1mg; Amoxicillin 1000mg,MMC-15497,03/10/2026,MMC-15497,1,1,
+real/real_00027.png,real,none,Dr. Nandini Singh,MMC-86116,25/10/2026,Paracetamol 625mg; Metformin 1000mg; Ibuprofen 200mg,MMC-86116,25/10/2026,MMC-86116,1,1,
+real/real_00034.png,real,none,Dr. Amit Nair,KMC-71269,07/10/2026,Amoxicillin 250mg; Atorvastatin 45mg; Alprazolam 0.25mg; Tramadol 50mg,KMC-71269,07/10/2026,KMC-71269,1,1,
+real/real_00048.png,real,none,Dr. Kavya Iyer,KMC-67047,27/09/2026,Paracetamol 250mg; Cetirizine 10mg,KMC-67047,27/09/2026,KMC-67047,1,1,
+real/real_00057.png,real,none,Dr. Meera Joshi,DMC-67025,31/10/2026,Metformin 625mg; Omeprazole 25mg,DMC-67025,31/10/2026,DMC-67025,1,1,
+fake/fake_00010.png,fake,pasted_text_edit,Dr. Sunita Patel,KMC-11644,21/11/2026,Tramadol 75mg; Pantoprazole 20mg; Atorvastatin 45mg; Alprazolam 2mg,KMC-11644,21/11/2026,KMC-11644,1,1,line 4: Azithromycin -> X. Tab. Alprazolam 2mg
+fake/fake_00013.png,fake,missing_stamp_sign,Dr. Karthik Sharma,MMC-18849,22/11/2026,Amoxicillin 1000mg; Atorvastatin 45mg; Ibuprofen 400mg; Tramadol 75mg,MMC-18849,22/11/2026,,0,1,"stamp=False, sign=True"
+fake/fake_00023.png,fake,stamp_mismatch,Dr. Sai Kumar,MMC-60308,26/11/2026,Omeprazole 40mg; Atorvastatin 45mg; Amlodipine 6.25mg; Alprazolam 1mg,MMC-60308,26/11/2026,GMC-70080,1,1,"header_reg=MMC-60308, stamp_reg=GMC-70080"
+fake/fake_00035.png,fake,stamp_mismatch,Dr. Sunita Patel,KMC-11644,02/11/2026,Tramadol 100mg; Amlodipine 10mg,KMC-11644,02/11/2026,TNMC-39564,1,1,"header_reg=KMC-11644, stamp_reg=TNMC-39564"
+fake/fake_00043.png,fake,missing_stamp_sign,Dr. Amit Deshmukh,KMC-75508,16/11/2026,Cetirizine 7.5mg; Amoxicillin 625mg; Paracetamol 250mg; Amlodipine 10mg,KMC-75508,16/11/2026,,0,0,"stamp=False, sign=False"
+fake/fake_00046.png,fake,pasted_text_edit,Dr. Arjun Chatterjee,UPMC-72198,04/11/2026,Metformin 250mg; Amlodipine 6.25mg; Cetirizine 5mg; Codeine 60mg,UPMC-72198,04/11/2026,UPMC-72198,1,1,line 4: Azithromycin -> X. Cap. Codeine 60mg

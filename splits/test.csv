@@ -1,0 +1,19 @@
+file,label,fake_type,doctor,reg_no,date,medicines,orig_reg_no,orig_date,stamp_reg_no,stamp_present,sign_present,tampered_detail
+real/real_00023.png,real,none,Dr. Reyansh Bhat,UPMC-53202,16/12/2026,Amlodipine 10mg; Azithromycin 250mg; Paracetamol 625mg,UPMC-53202,16/12/2026,UPMC-53202,1,1,
+real/real_00026.png,real,none,Dr. Pranav Bhat,DMC-84900,23/11/2026,Tramadol 75mg; Cetirizine 7.5mg,DMC-84900,23/11/2026,DMC-84900,1,1,
+real/real_00030.png,real,none,Dr. Amit Pillai,TNMC-60578,22/10/2026,Omeprazole 25mg; Tramadol 100mg,TNMC-60578,22/10/2026,TNMC-60578,1,1,
+real/real_00032.png,real,none,Dr. Pooja Kumar,KMC-63634,04/10/2026,Omeprazole 40mg; Azithromycin 500mg; Cetirizine 5mg,KMC-63634,04/10/2026,KMC-63634,1,1,
+real/real_00040.png,real,none,Dr. Ishaan Reddy,GMC-34824,07/10/2026,Omeprazole 10mg; Atorvastatin 80mg; Amoxicillin 625mg,GMC-34824,07/10/2026,GMC-34824,1,1,
+real/real_00044.png,real,none,Dr. Diya Kulkarni,KMC-29052,06/11/2026,Omeprazole 25mg; Azithromycin 375mg; Pantoprazole 20mg; Cetirizine 10mg,KMC-29052,06/11/2026,KMC-29052,1,1,
+real/real_00049.png,real,none,Dr. Ishaan Gupta,TNMC-72382,23/10/2026,Azithromycin 375mg; Ibuprofen 400mg,TNMC-72382,23/10/2026,TNMC-72382,1,1,
+fake/fake_00000.png,fake,unregistered_reg_no,Dr. Vivaan Kaur,TNMC-84320,24/11/2026,Atorvastatin 10mg; Pantoprazole 30mg,TNMC-15769,24/11/2026,TNMC-15769,1,1,header_reg=TNMC-84320 (orig=TNMC-15769)
+fake/fake_00004.png,fake,pasted_text_edit,Dr. Siddharth Rao,GMC-91133,02/11/2026,Amoxicillin 250mg; Codeine 60mg; Azithromycin 250mg,GMC-91133,02/11/2026,GMC-91133,1,1,line 2: Alprazolam -> X. Cap. Codeine 60mg
+fake/fake_00005.png,fake,stamp_mismatch,Dr. Arjun Chatterjee,TNMC-45251,11/10/2026,Pantoprazole 20mg; Azithromycin 500mg; Alprazolam 1mg,TNMC-45251,11/10/2026,UPMC-61920,1,1,"header_reg=TNMC-45251, stamp_reg=UPMC-61920"
+fake/fake_00011.png,fake,stamp_mismatch,Dr. Meera Singh,TNMC-94630,02/10/2026,Ibuprofen 400mg; Pantoprazole 20mg; Azithromycin 250mg; Paracetamol 625mg,TNMC-94630,02/10/2026,DMC-68125,1,1,"header_reg=TNMC-94630, stamp_reg=DMC-68125"
+fake/fake_00014.png,fake,dose_tampered,Dr. Arjun Chatterjee,TNMC-45251,13/10/2026,Metformin 1000mg; Amoxicillin 5000mg; Atorvastatin 80mg; Ibuprofen 200mg,TNMC-45251,13/10/2026,TNMC-45251,1,1,Amoxicillin: 625mg -> 5000mg (8x)
+fake/fake_00015.png,fake,future_date,Dr. Sai Verma,GMC-53061,01/05/2027,Atorvastatin 45mg; Pantoprazole 40mg; Amoxicillin 625mg,GMC-53061,23/11/2026,GMC-53061,1,1,date=01/05/2027 (+133d)
+fake/fake_00022.png,fake,pasted_text_edit,Dr. Priya Singh,KMC-58134,30/10/2026,Atorvastatin 45mg; Tramadol 200mg,KMC-58134,30/10/2026,KMC-58134,1,1,line 2: Paracetamol -> X. Tab. Tramadol 200mg
+fake/fake_00025.png,fake,missing_stamp_sign,Dr. Ishaan Gupta,TNMC-72382,23/09/2026,Amoxicillin 1000mg; Alprazolam 1mg; Cetirizine 7.5mg,TNMC-72382,23/09/2026,,0,1,"stamp=False, sign=True"
+fake/fake_00029.png,fake,stamp_mismatch,Dr. Shreya Kumar,UPMC-89190,03/11/2026,Tramadol 100mg; Amoxicillin 250mg; Atorvastatin 10mg; Omeprazole 10mg,UPMC-89190,03/11/2026,KMC-75508,1,1,"header_reg=UPMC-89190, stamp_reg=KMC-75508"
+fake/fake_00043.png,fake,missing_stamp_sign,Dr. Amit Deshmukh,KMC-75508,16/11/2026,Cetirizine 7.5mg; Amoxicillin 625mg; Paracetamol 250mg; Amlodipine 10mg,KMC-75508,16/11/2026,,0,0,"stamp=False, sign=False"
+fake/fake_00048.png,fake,unregistered_reg_no,Dr. Reyansh Rao,DMC-77933,23/09/2026,Amlodipine 6.25mg; Paracetamol 250mg,KMC-22731,23/09/2026,KMC-22731,1,1,header_reg=DMC-77933 (orig=KMC-22731)

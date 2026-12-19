@@ -1,0 +1,66 @@
+{
+  "dataset": "dataset",
+  "group_key": "orig_reg_no",
+  "seed": 42,
+  "target_shares": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "allowed_fake_types": "all",
+  "total_images": 120,
+  "total_doctors": 102,
+  "zero_doctor_leakage": true,
+  "splits": {
+    "train": {
+      "n_images": 84,
+      "n_doctors": 71,
+      "labels": {
+        "fake": 41,
+        "real": 43
+      },
+      "fake_types": {
+        "dose_tampered": 7,
+        "future_date": 6,
+        "missing_stamp_sign": 8,
+        "none": 43,
+        "pasted_text_edit": 7,
+        "stamp_mismatch": 6,
+        "unregistered_reg_no": 7
+      }
+    },
+    "val": {
+      "n_images": 18,
+      "n_doctors": 15,
+      "labels": {
+        "fake": 8,
+        "real": 10
+      },
+      "fake_types": {
+        "dose_tampered": 2,
+        "future_date": 3,
+        "none": 10,
+        "pasted_text_edit": 1,
+        "stamp_mismatch": 1,
+        "unregistered_reg_no": 1
+      }
+    },
+    "test": {
+      "n_images": 18,
+      "n_doctors": 16,
+      "labels": {
+        "fake": 11,
+        "real": 7
+      },
+      "fake_types": {
+        "dose_tampered": 1,
+        "future_date": 1,
+        "missing_stamp_sign": 2,
+        "none": 7,
+        "pasted_text_edit": 2,
+        "stamp_mismatch": 3,
+        "unregistered_reg_no": 2
+      }
+    }
+  }
+}

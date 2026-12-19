@@ -1,0 +1,61 @@
+{
+  "dataset": "dataset",
+  "group_key": "orig_reg_no",
+  "seed": 42,
+  "target_shares": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "allowed_fake_types": [
+    "missing_stamp_sign",
+    "pasted_text_edit",
+    "stamp_mismatch"
+  ],
+  "total_images": 90,
+  "total_doctors": 79,
+  "zero_doctor_leakage": true,
+  "splits": {
+    "train": {
+      "n_images": 64,
+      "n_doctors": 55,
+      "labels": {
+        "fake": 20,
+        "real": 44
+      },
+      "fake_types": {
+        "missing_stamp_sign": 7,
+        "none": 44,
+        "pasted_text_edit": 5,
+        "stamp_mismatch": 8
+      }
+    },
+    "val": {
+      "n_images": 13,
+      "n_doctors": 12,
+      "labels": {
+        "fake": 4,
+        "real": 9
+      },
+      "fake_types": {
+        "missing_stamp_sign": 1,
+        "none": 9,
+        "pasted_text_edit": 3
+      }
+    },
+    "test": {
+      "n_images": 13,
+      "n_doctors": 12,
+      "labels": {
+        "fake": 6,
+        "real": 7
+      },
+      "fake_types": {
+        "missing_stamp_sign": 2,
+        "none": 7,
+        "pasted_text_edit": 2,
+        "stamp_mismatch": 2
+      }
+    }
+  }
+}

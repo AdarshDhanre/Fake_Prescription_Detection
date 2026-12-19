@@ -1,0 +1,13 @@
+name,unit,min_dose,max_dose,schedule
+Paracetamol,mg,250,1000,OTC
+Amoxicillin,mg,250,1000,H
+Azithromycin,mg,250,500,H
+Cetirizine,mg,5,10,OTC
+Metformin,mg,250,1000,H
+Atorvastatin,mg,10,80,H
+Amlodipine,mg,2.5,10,H
+Pantoprazole,mg,20,40,H
+Ibuprofen,mg,200,600,OTC
+Omeprazole,mg,10,40,H
+Alprazolam,mg,0.25,1,H1
+Tramadol,mg,50,100,H1

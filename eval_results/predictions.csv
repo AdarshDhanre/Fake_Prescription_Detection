@@ -1,0 +1,121 @@
+file,true_label,fake_type,pred_label,correct,risk_score,triggered_rules,gt_reg_no,pred_reg_no,gt_date,pred_date,stamp_present,stamp_reg_no,sign_present,tampered_detail
+real/real_00000.png,real,none,real,1,0,,MMC-18757,MMC-18757,03/11/2026,03/11/2026,1,,1,
+real/real_00001.png,real,none,real,1,0,,KMC-38881,KMC-38881,02/11/2026,02/11/2026,1,,1,
+real/real_00002.png,real,none,real,1,0,,GMC-47430,GMC-47430,15/11/2026,15/11/2026,1,GMC-47430,1,
+real/real_00003.png,real,none,real,1,0,,TNMC-94046,TNMC-94046,06/11/2026,06/11/2026,1,TNMC-94046,1,
+real/real_00004.png,real,none,real,1,0,,UPMC-64543,UPMC-64543,03/11/2026,03/11/2026,1,UPMC-64543,1,
+real/real_00005.png,real,none,real,1,0,,GMC-84454,GMC-84454,26/11/2026,26/11/2026,1,GMC-84454,1,
+real/real_00006.png,real,none,real,1,0,,DMC-79517,DMC-79517,21/11/2026,21/11/2026,1,DMC-79517,1,
+real/real_00007.png,real,none,real,1,0,,KMC-45090,KMC-45090,08/10/2026,08/10/2026,1,KMC-45090,1,
+real/real_00008.png,real,none,real,1,0,,KMC-30755,KMC-30755,03/12/2026,03/12/2026,1,KMC-30755,1,
+real/real_00009.png,real,none,real,1,0,,GMC-47430,GMC-47430,30/09/2026,30/09/2026,1,GMC-47430,1,
+real/real_00010.png,real,none,real,1,0,,KMC-50801,KMC-50801,17/10/2026,17/10/2026,1,KMC-50801,1,
+real/real_00011.png,real,none,real,1,0,,MMC-79158,MMC-79158,10/12/2026,10/12/2026,1,MMC-79158,1,
+real/real_00012.png,real,none,real,1,0,,DMC-31487,DMC-31487,31/10/2026,31/10/2026,1,,1,
+real/real_00013.png,real,none,real,1,0,,UPMC-30284,UPMC-30284,28/10/2026,28/10/2026,1,UPMC-30284,1,
+real/real_00014.png,real,none,real,1,0,,KMC-22669,KMC-22669,10/10/2026,10/10/2026,1,KMC-22669,1,
+real/real_00015.png,real,none,real,1,0,,UPMC-71870,UPMC-71870,08/10/2026,08/10/2026,1,UPMC-71870,1,
+real/real_00016.png,real,none,real,1,0,,GMC-74080,GMC-74080,28/11/2026,28/11/2026,1,GMC-74080,1,
+real/real_00017.png,real,none,real,1,0,,GMC-45197,GMC-45197,01/10/2026,01/10/2026,1,GMC-45197,1,
+real/real_00018.png,real,none,real,1,0,,TNMC-62402,TNMC-62402,15/10/2026,15/10/2026,1,TNMC-62402,1,
+real/real_00019.png,real,none,real,1,0,,MMC-15497,MMC-15497,03/10/2026,03/10/2026,1,MMC-15497,1,
+real/real_00020.png,real,none,real,1,0,,UPMC-60182,UPMC-60182,09/10/2026,09/10/2026,1,UPMC-60182,1,
+real/real_00021.png,real,none,real,1,0,,DMC-16699,DMC-16699,24/10/2026,24/10/2026,1,DMC-16699,1,
+real/real_00022.png,real,none,real,1,0,,TNMC-80645,TNMC-80645,13/10/2026,13/10/2026,1,,1,
+real/real_00023.png,real,none,real,1,0,,UPMC-53202,UPMC-53202,16/12/2026,16/12/2026,1,UPMC-53202,1,
+real/real_00024.png,real,none,real,1,0,,UPMC-59708,UPMC-59708,23/10/2026,23/10/2026,1,UPMC-59708,1,
+real/real_00025.png,real,none,real,1,0,,DMC-77983,DMC-77983,30/10/2026,30/10/2026,1,DMC-77983,1,
+real/real_00026.png,real,none,real,1,0,,DMC-84900,DMC-84900,23/11/2026,23/11/2026,1,DMC-84900,1,
+real/real_00027.png,real,none,real,1,0,,MMC-86116,MMC-86116,25/10/2026,25/10/2026,1,MMC-86176,1,
+real/real_00028.png,real,none,real,1,0,,DMC-71418,DMC-71418,05/11/2026,05/11/2026,1,DMC-71418,1,
+real/real_00029.png,real,none,real,1,0,,TNMC-39564,TNMC-39564,17/12/2026,17/12/2026,1,TNMC-39564,1,
+real/real_00030.png,real,none,real,1,0,,TNMC-60578,TNMC-60578,22/10/2026,22/10/2026,1,TNMC-60578,1,
+real/real_00031.png,real,none,fake,0,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,KMC-71251,KMC-712511,02/10/2026,02/10/2026,1,KMC-71251,1,
+real/real_00032.png,real,none,real,1,0,,KMC-63634,KMC-63634,04/10/2026,04/10/2026,1,KMC-63634,1,
+real/real_00033.png,real,none,real,1,0,,MMC-34390,MMC-34390,04/11/2026,04/11/2026,1,MMC-34390,1,
+real/real_00034.png,real,none,real,1,0,,KMC-71269,KMC-71269,07/10/2026,07/10/2026,1,,1,
+real/real_00035.png,real,none,real,1,0,,DMC-71418,DMC-71418,08/10/2026,08/10/2026,1,DMC-71418,1,
+real/real_00036.png,real,none,real,1,0,,UPMC-91727,UPMC-91727,20/11/2026,20/11/2026,1,UPMC-381727,1,
+real/real_00037.png,real,none,real,1,0,,TNMC-38858,TNMC-38858,11/11/2026,11/11/2026,1,,1,
+real/real_00038.png,real,none,real,1,0,,MMC-77085,MMC-77085,15/12/2026,15/12/2026,1,MMC-77085,1,
+real/real_00039.png,real,none,real,1,0,,KMC-40590,KMC-40590,05/11/2026,05/11/2026,1,KMC-40590,1,
+real/real_00040.png,real,none,real,1,0,,GMC-34824,GMC-34824,07/10/2026,07/10/2026,1,GMC-34824,1,
+real/real_00041.png,real,none,real,1,0,,UPMC-86082,UPMC-86082,20/11/2026,20/11/2026,1,UPMC-86082,1,
+real/real_00042.png,real,none,real,1,0,,GMC-28800,GMC-28800,15/11/2026,15/11/2026,1,,1,
+real/real_00043.png,real,none,real,1,0,,UPMC-64543,UPMC-64543,04/11/2026,04/11/2026,1,UPMC-64543,1,
+real/real_00044.png,real,none,real,1,0,,KMC-29052,KMC-29052,06/11/2026,06/11/2026,1,KMC-29052,1,
+real/real_00045.png,real,none,real,1,0,,KMC-97136,KMC-97136,10/12/2026,10/12/2026,1,KMC-39714,1,
+real/real_00046.png,real,none,real,1,0,,TNMC-70376,TNMC-70376,05/11/2026,05/11/2026,1,TNMC-70376,1,
+real/real_00047.png,real,none,real,1,0,,MMC-25629,MMC-25629,29/11/2026,29/11/2026,1,MMC-25629,1,
+real/real_00048.png,real,none,real,1,0,,KMC-67047,KMC-67047,27/09/2026,27/09/2026,1,KMC-67047,1,
+real/real_00049.png,real,none,real,1,0,,TNMC-72382,TNMC-72382,23/10/2026,23/10/2026,1,TNMC-72382,1,
+real/real_00050.png,real,none,real,1,0,,UPMC-76065,UPMC-76065,01/11/2026,01/11/2026,1,UPMC-76065,1,
+real/real_00051.png,real,none,real,1,0,,TNMC-12577,TNMC-12577,17/12/2026,17/12/2026,1,,1,
+real/real_00052.png,real,none,real,1,0,,TNMC-97683,TNMC-97683,30/09/2026,30/09/2026,1,,1,
+real/real_00053.png,real,none,real,1,0,,KMC-30755,KMC-30755,03/11/2026,03/11/2026,1,KMC-30755,1,
+real/real_00054.png,real,none,real,1,0,,DMC-79149,DMC-79149,19/12/2026,19/12/2026,1,,1,
+real/real_00055.png,real,none,real,1,0,,UPMC-32619,UPMC-32619,27/09/2026,27/09/2026,1,UPMC-32619,1,
+real/real_00056.png,real,none,real,1,0,,TNMC-51796,TNMC-51796,23/10/2026,23/10/2026,1,TNMC-51796,1,
+real/real_00057.png,real,none,real,1,25,R3_FUTURE_DATE,DMC-67025,DMC-67025,31/10/2026,,1,DMC-67025,1,
+real/real_00058.png,real,none,real,1,0,,UPMC-85472,UPMC-85472,21/09/2026,21/09/2026,1,UPMC-85472,1,
+real/real_00059.png,real,none,real,1,0,,MMC-62569,MMC-62569,13/11/2026,13/11/2026,1,MMC-62569,1,
+fake/fake_00000.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,TNMC-84320,TNMC-84320,24/11/2026,24/11/2026,1,TNMC-15769,1,header_reg=TNMC-84320 (orig=TNMC-15769)
+fake/fake_00001.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,KMC-22669,KMC-22669,06/12/2026,06/12/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00002.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,TNMC-79660,TNMC-79660,18/12/2026,18/12/2026,1,TNMC-79660,1,Omeprazole: 40mg -> 400mg (10x)
+fake/fake_00003.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,TNMC-75221,TNMC-75221,11/06/2027,11/06/2027,1,TNMC-75221,1,date=11/06/2027 (+174d)
+fake/fake_00004.png,fake,pasted_text_edit,fake,1,100,R6_UNKNOWN_MEDICINE;R10_TAMPERED_LINE_ANOMALY,GMC-91133,GMC-91133,02/11/2026,02/11/2026,1,GMC-91133,1,line 2: Alprazolam -> X. Cap. Codeine 60mg
+fake/fake_00005.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,TNMC-45251,TNMC-45251,11/10/2026,11/10/2026,1,UPMC-61920,1,"header_reg=TNMC-45251, stamp_reg=UPMC-61920"
+fake/fake_00006.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,KMC-64807,KMCC-64807,02/10/2026,02/10/2026,1,GMC-45984,1,header_reg=KMC-64807 (orig=GMC-45984)
+fake/fake_00007.png,fake,missing_stamp_sign,fake,1,100,R7_MISSING_STAMP;R8_MISSING_SIGNATURE,UPMC-39678,UPMC-39678,08/10/2026,08/10/2026,0,,0,"stamp=False, sign=False"
+fake/fake_00008.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,MMC-19993,MMC-19993,13/11/2026,13/11/2026,1,MMC-19993,1,Pantoprazole: 30mg -> 150mg (5x)
+fake/fake_00009.png,fake,future_date,fake,1,100,R3_FUTURE_DATE;R8_MISSING_SIGNATURE,MMC-59613,MMC-59613,06/06/2027,06/06/2027,1,,0,date=06/06/2027 (+169d)
+fake/fake_00010.png,fake,pasted_text_edit,fake,1,100,R5_DOSE_OUT_OF_RANGE;R10_TAMPERED_LINE_ANOMALY,KMC-11644,KMC-11644,21/11/2026,21/11/2026,1,,1,line 4: Azithromycin -> X. Tab. Alprazolam 2mg
+fake/fake_00011.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,TNMC-94630,TNMC-94630,02/10/2026,02/10/2026,1,DMC-68125,1,"header_reg=TNMC-94630, stamp_reg=DMC-68125"
+fake/fake_00012.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,GMC-58029,GMC-58029,28/09/2026,28/09/2026,1,MMC-15437,1,header_reg=GMC-58029 (orig=MMC-15497)
+fake/fake_00013.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,MMC-18849,MMC-18849,22/11/2026,22/11/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00014.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,TNMC-45251,TNMC-45251,13/10/2026,13/10/2026,1,TNMC-45251,1,Amoxicillin: 625mg -> 5000mg (8x)
+fake/fake_00015.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,GMC-53061,GMC-53061,01/05/2027,01/05/2027,1,GMC-53061,1,date=01/05/2027 (+133d)
+fake/fake_00016.png,fake,pasted_text_edit,fake,1,100,R5_DOSE_OUT_OF_RANGE;R10_TAMPERED_LINE_ANOMALY,UPMC-36551,UPMC-36551,09/12/2026,09/12/2026,1,UPMC-36551,1,line 2: Ibuprofen -> X. Tab. Tramadol 200mg
+fake/fake_00017.png,fake,stamp_mismatch,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,MMC-64199,MMG-64199,05/12/2026,05/12/2026,1,UPMC-76065,1,"header_reg=MMC-64199, stamp_reg=UPMC-76065"
+fake/fake_00018.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R5_DOSE_OUT_OF_RANGE,UPMC-41616,UPMC-41616,13/10/2026,13/10/2026,1,,1,header_reg=UPMC-41616 (orig=DMC-32223)
+fake/fake_00019.png,fake,missing_stamp_sign,fake,1,100,R7_MISSING_STAMP;R8_MISSING_SIGNATURE,MMC-83668,MMC-83668,11/12/2026,11/12/2026,0,,0,"stamp=False, sign=False"
+fake/fake_00020.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,UPMC-60182,UPMC-60182,01/11/2026,01/11/2026,1,UPMC-60182,1,Azithromycin: 375mg -> 3750mg (10x)
+fake/fake_00021.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,DMC-23324,DMC-23324,28/02/2027,28/02/2027,1,,1,date=28/02/2027 (+71d)
+fake/fake_00022.png,fake,pasted_text_edit,fake,1,100,R5_DOSE_OUT_OF_RANGE;R10_TAMPERED_LINE_ANOMALY,KMC-58134,KMC-58134,30/10/2026,30/10/2026,1,,1,line 2: Paracetamol -> X. Tab. Tramadol 200mg
+fake/fake_00023.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,MMC-60308,MMC-60308,26/11/2026,26/11/2026,1,GMC-70030,1,"header_reg=MMC-60308, stamp_reg=GMC-70080"
+fake/fake_00024.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,UPMC-61384,UPMC-61384,30/10/2026,30/10/2026,1,TNMC-32106,1,header_reg=UPMC-61384 (orig=TNMC-32106)
+fake/fake_00025.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,TNMC-72382,TNMC-72382,23/09/2026,23/09/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00026.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,TNMC-97683,TNMC-97683,01/11/2026,01/11/2026,1,TNMC-97683,1,Ibuprofen: 400mg -> 3200mg (8x)
+fake/fake_00027.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,KMC-97136,KMC-97136,04/03/2027,04/03/2027,1,KMC-97136,1,date=04/03/2027 (+75d)
+fake/fake_00028.png,fake,pasted_text_edit,fake,1,100,R5_DOSE_OUT_OF_RANGE;R10_TAMPERED_LINE_ANOMALY,TNMC-44809,TNMC-44809,16/10/2026,16/10/2026,1,,1,line 3: Pantoprazole -> X. Tab. Alprazolam 2mg
+fake/fake_00029.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,UPMC-89190,UPMC-89190,03/11/2026,03/11/2026,1,KMC-75508,1,"header_reg=UPMC-89190, stamp_reg=KMC-75508"
+fake/fake_00030.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,MMC-88696,MMC-88696,02/11/2026,02/11/2026,1,DMC-21181,1,header_reg=MMC-88696 (orig=DMC-21181)
+fake/fake_00031.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,DMC-31487,DMC-31487,09/12/2026,09/12/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00032.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,KMC-57180,KMC-57180,01/11/2026,01/11/2026,1,KMC-57180,1,Pantoprazole: 20mg -> 160mg (8x)
+fake/fake_00033.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,DMC-60426,DMC-60426,10/06/2027,10/06/2027,1,DMC-60426,1,date=10/06/2027 (+173d)
+fake/fake_00034.png,fake,pasted_text_edit,fake,1,100,R6_UNKNOWN_MEDICINE;R10_TAMPERED_LINE_ANOMALY,TNMC-22544,TNMC-22544,29/09/2026,29/09/2026,1,,1,line 2: Omeprazole -> X. Cap. Codeine 60mg
+fake/fake_00035.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,KMC-11644,KMC-11644,02/11/2026,02/11/2026,1,TNMC-39564,1,"header_reg=KMC-11644, stamp_reg=TNMC-39564"
+fake/fake_00036.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,MMC-11673,MMC-11673,19/12/2026,19/12/2026,1,GMC-84394,1,header_reg=MMC-11673 (orig=GMC-84394)
+fake/fake_00037.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,DMC-54773,DMC-54773,18/10/2026,18/10/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00038.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,GMC-20602,GMC-20602,13/12/2026,13/12/2026,1,GMC-20602,1,Pantoprazole: 30mg -> 150mg (5x)
+fake/fake_00039.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,MMC-14221,MMC-14221,10/03/2027,10/03/2027,1,MMC-14224,1,date=10/03/2027 (+81d)
+fake/fake_00040.png,fake,pasted_text_edit,fake,1,100,R6_UNKNOWN_MEDICINE;R10_TAMPERED_LINE_ANOMALY,MMC-22613,MMC-22613,20/09/2026,20/09/2026,1,,1,line 2: Omeprazole -> X. Cap. Codeine 60mg
+fake/fake_00041.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,MMC-51875,MMC-51875,06/11/2026,06/11/2026,1,DMC-68125,1,"header_reg=MMC-51875, stamp_reg=DMC-68125"
+fake/fake_00042.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,DMC-82207,DMC-82207,12/11/2026,12/11/2026,1,TNMC-57752,1,header_reg=DMC-82207 (orig=TNMC-57752)
+fake/fake_00043.png,fake,missing_stamp_sign,fake,1,100,R7_MISSING_STAMP;R8_MISSING_SIGNATURE,KMC-75508,KMC-75508,16/11/2026,16/11/2026,0,,0,"stamp=False, sign=False"
+fake/fake_00044.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,MMC-68279,MMC-68279,21/10/2026,21/10/2026,1,MMC-68279,1,Pantoprazole: 20mg -> 100mg (5x)
+fake/fake_00045.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,UPMC-62695,UPMC-62695,09/04/2027,09/04/2027,1,UPMC-62695,1,date=09/04/2027 (+111d)
+fake/fake_00046.png,fake,pasted_text_edit,fake,1,100,R6_UNKNOWN_MEDICINE;R10_TAMPERED_LINE_ANOMALY,UPMC-72198,UPMC-72198,04/11/2026,04/11/2026,1,UPMC-72198,1,line 4: Azithromycin -> X. Cap. Codeine 60mg
+fake/fake_00047.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,UPMC-85472,UPMC-85472,24/09/2026,24/09/2026,1,UPMC-43683,1,"header_reg=UPMC-85472, stamp_reg=UPMC-43683"
+fake/fake_00048.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,DMC-77933,DMC-77933,23/09/2026,23/09/2026,1,KMC-22731,1,header_reg=DMC-77933 (orig=KMC-22731)
+fake/fake_00049.png,fake,missing_stamp_sign,fake,1,100,R7_MISSING_STAMP;R8_MISSING_SIGNATURE,GMC-92638,GMC-92638,21/10/2026,21/10/2026,0,,0,"stamp=False, sign=False"
+fake/fake_00050.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,KMC-75734,KMC-75734,23/11/2026,23/11/2026,1,KMC-75734,1,Omeprazole: 10mg -> 50mg (5x)
+fake/fake_00051.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,DMC-11361,DMC-11361,09/06/2027,09/06/2027,1,DMC-11361,1,date=09/06/2027 (+172d)
+fake/fake_00052.png,fake,pasted_text_edit,fake,1,100,R6_UNKNOWN_MEDICINE;R10_TAMPERED_LINE_ANOMALY,TNMC-57752,TNMC-57752,09/11/2026,09/11/2026,1,TNMC-57752,1,line 1: Metformin -> X. Cap. Codeine 60mg
+fake/fake_00053.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,MMC-71396,MMC-71396,11/12/2026,11/12/2026,1,TNMC-15769,1,"header_reg=MMC-71396, stamp_reg=TNMC-15769"
+fake/fake_00054.png,fake,unregistered_reg_no,fake,1,100,R1_UNREGISTERED_DOCTOR;R9_STAMP_MISMATCH,KMC-30916,KMC-30916,26/11/2026,26/11/2026,1,KMC-34630,1,header_reg=KMC-30916 (orig=KMC-34630)
+fake/fake_00055.png,fake,missing_stamp_sign,fake,1,60,R7_MISSING_STAMP,MMC-34390,MMC-34390,30/11/2026,30/11/2026,0,,1,"stamp=False, sign=True"
+fake/fake_00056.png,fake,dose_tampered,fake,1,65,R5_DOSE_OUT_OF_RANGE,MMC-18757,MMC-18757,19/12/2026,19/12/2026,1,MMC-18757,1,Azithromycin: 375mg -> 3750mg (10x)
+fake/fake_00057.png,fake,future_date,fake,1,65,R3_FUTURE_DATE,DMC-80114,DMC-80114,31/12/2026,31/12/2026,1,DMC-80114,1,date=31/12/2026 (+12d)
+fake/fake_00058.png,fake,pasted_text_edit,fake,1,100,R5_DOSE_OUT_OF_RANGE;R10_TAMPERED_LINE_ANOMALY,DMC-15883,DMC-15883,13/11/2026,13/11/2026,1,DMC-15883,1,line 1: Omeprazole -> X. Tab. Alprazolam 2mg
+fake/fake_00059.png,fake,stamp_mismatch,fake,1,70,R9_STAMP_MISMATCH,GMC-92638,GMC-92638,04/12/2026,04/12/2026,1,UPMC-89190,1,"header_reg=GMC-92638, stamp_reg=UPMC-89190"

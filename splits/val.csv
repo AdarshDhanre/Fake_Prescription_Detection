@@ -1,0 +1,19 @@
+file,label,fake_type,doctor,reg_no,date,medicines,orig_reg_no,orig_date,stamp_reg_no,stamp_present,sign_present,tampered_detail
+real/real_00028.png,real,none,Dr. Pooja Mehta,DMC-71418,05/11/2026,Atorvastatin 10mg; Omeprazole 25mg; Alprazolam 1mg,DMC-71418,05/11/2026,DMC-71418,1,1,
+real/real_00031.png,real,none,Dr. Sai Bhat,KMC-71251,02/10/2026,Tramadol 50mg; Pantoprazole 40mg,KMC-71251,02/10/2026,KMC-71251,1,1,
+real/real_00035.png,real,none,Dr. Pooja Mehta,DMC-71418,08/10/2026,Tramadol 50mg; Amoxicillin 250mg; Pantoprazole 20mg; Alprazolam 0.625mg,DMC-71418,08/10/2026,DMC-71418,1,1,
+real/real_00038.png,real,none,Dr. Suresh Choudhary,MMC-77085,15/12/2026,Alprazolam 0.25mg; Cetirizine 10mg; Pantoprazole 40mg,MMC-77085,15/12/2026,MMC-77085,1,1,
+real/real_00047.png,real,none,Dr. Shreya Banerjee,MMC-25629,29/11/2026,Alprazolam 1mg; Cetirizine 5mg; Omeprazole 10mg,MMC-25629,29/11/2026,MMC-25629,1,1,
+real/real_00050.png,real,none,Dr. Vihaan Joshi,UPMC-76065,01/11/2026,Omeprazole 40mg; Pantoprazole 40mg; Alprazolam 0.625mg,UPMC-76065,01/11/2026,UPMC-76065,1,1,
+real/real_00052.png,real,none,Dr. Ritu Pillai,TNMC-97683,30/09/2026,Omeprazole 40mg; Amoxicillin 625mg,TNMC-97683,30/09/2026,TNMC-97683,1,1,
+real/real_00054.png,real,none,Dr. Sunita Deshmukh,DMC-79149,19/12/2026,Tramadol 100mg; Alprazolam 1mg; Pantoprazole 40mg; Omeprazole 10mg,DMC-79149,19/12/2026,DMC-79149,1,1,
+real/real_00057.png,real,none,Dr. Meera Joshi,DMC-67025,31/10/2026,Metformin 625mg; Omeprazole 25mg,DMC-67025,31/10/2026,DMC-67025,1,1,
+real/real_00058.png,real,none,Dr. Pranav Pillai,UPMC-85472,21/09/2026,Ibuprofen 600mg; Alprazolam 0.625mg; Metformin 625mg,UPMC-85472,21/09/2026,UPMC-85472,1,1,
+fake/fake_00021.png,fake,future_date,Dr. Vivaan Rao,DMC-23324,28/02/2027,Atorvastatin 80mg; Amlodipine 6.25mg; Omeprazole 10mg,DMC-23324,24/10/2026,DMC-23324,1,1,date=28/02/2027 (+71d)
+fake/fake_00026.png,fake,dose_tampered,Dr. Ritu Pillai,TNMC-97683,01/11/2026,Omeprazole 10mg; Ibuprofen 3200mg,TNMC-97683,01/11/2026,TNMC-97683,1,1,Ibuprofen: 400mg -> 3200mg (8x)
+fake/fake_00034.png,fake,pasted_text_edit,Dr. Pranav Pillai,TNMC-22544,29/09/2026,Azithromycin 375mg; Codeine 60mg; Pantoprazole 30mg,TNMC-22544,29/09/2026,TNMC-22544,1,1,line 2: Omeprazole -> X. Cap. Codeine 60mg
+fake/fake_00039.png,fake,future_date,Dr. Vikram Verma,MMC-14221,10/03/2027,Pantoprazole 20mg; Paracetamol 625mg; Azithromycin 375mg; Tramadol 50mg,MMC-14221,16/10/2026,MMC-14221,1,1,date=10/03/2027 (+81d)
+fake/fake_00047.png,fake,stamp_mismatch,Dr. Pranav Pillai,UPMC-85472,24/09/2026,Amlodipine 2.5mg; Metformin 1000mg; Omeprazole 10mg,UPMC-85472,24/09/2026,UPMC-43683,1,1,"header_reg=UPMC-85472, stamp_reg=UPMC-43683"
+fake/fake_00050.png,fake,dose_tampered,Dr. Pooja Verma,KMC-75734,23/11/2026,Amlodipine 2.5mg; Omeprazole 50mg,KMC-75734,23/11/2026,KMC-75734,1,1,Omeprazole: 10mg -> 50mg (5x)
+fake/fake_00051.png,fake,future_date,Dr. Shreya Banerjee,DMC-11361,09/06/2027,Cetirizine 10mg; Atorvastatin 80mg; Pantoprazole 40mg,DMC-11361,24/10/2026,DMC-11361,1,1,date=09/06/2027 (+172d)
+fake/fake_00054.png,fake,unregistered_reg_no,Dr. Meera Menon,KMC-30916,26/11/2026,Metformin 1000mg; Cetirizine 7.5mg; Alprazolam 1mg; Paracetamol 250mg,KMC-34630,26/11/2026,KMC-34630,1,1,header_reg=KMC-30916 (orig=KMC-34630)

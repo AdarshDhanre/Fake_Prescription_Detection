@@ -1,0 +1,14 @@
+file,label,fake_type,doctor,reg_no,date,medicines,orig_reg_no,orig_date,stamp_reg_no,stamp_present,sign_present,tampered_detail
+real/real_00001.png,real,none,Dr. Ananya Joshi,KMC-38881,02/11/2026,Omeprazole 10mg; Amoxicillin 250mg; Alprazolam 0.25mg,KMC-38881,02/11/2026,KMC-38881,1,1,
+real/real_00011.png,real,none,Dr. Nandini Menon,MMC-79158,10/12/2026,Pantoprazole 20mg; Cetirizine 7.5mg; Azithromycin 375mg; Amoxicillin 250mg,MMC-79158,10/12/2026,MMC-79158,1,1,
+real/real_00013.png,real,none,Dr. Vivaan Joshi,UPMC-30284,28/10/2026,Tramadol 50mg; Omeprazole 40mg,UPMC-30284,28/10/2026,UPMC-30284,1,1,
+real/real_00020.png,real,none,Dr. Rahul Verma,UPMC-60182,09/10/2026,Azithromycin 375mg; Ibuprofen 600mg; Amlodipine 2.5mg; Cetirizine 5mg,UPMC-60182,09/10/2026,UPMC-60182,1,1,
+real/real_00023.png,real,none,Dr. Reyansh Bhat,UPMC-53202,16/12/2026,Amlodipine 10mg; Azithromycin 250mg; Paracetamol 625mg,UPMC-53202,16/12/2026,UPMC-53202,1,1,
+real/real_00026.png,real,none,Dr. Pranav Bhat,DMC-84900,23/11/2026,Tramadol 75mg; Cetirizine 7.5mg,DMC-84900,23/11/2026,DMC-84900,1,1,
+real/real_00028.png,real,none,Dr. Pooja Mehta,DMC-71418,05/11/2026,Atorvastatin 10mg; Omeprazole 25mg; Alprazolam 1mg,DMC-71418,05/11/2026,DMC-71418,1,1,
+real/real_00035.png,real,none,Dr. Pooja Mehta,DMC-71418,08/10/2026,Tramadol 50mg; Amoxicillin 250mg; Pantoprazole 20mg; Alprazolam 0.625mg,DMC-71418,08/10/2026,DMC-71418,1,1,
+real/real_00042.png,real,none,Dr. Vihaan Kaur,GMC-28800,15/11/2026,Ibuprofen 600mg; Metformin 625mg; Tramadol 75mg; Azithromycin 250mg,GMC-28800,15/11/2026,GMC-28800,1,1,
+fake/fake_00007.png,fake,missing_stamp_sign,Dr. Pooja Patel,UPMC-39678,08/10/2026,Pantoprazole 30mg; Alprazolam 1mg,UPMC-39678,08/10/2026,,0,0,"stamp=False, sign=False"
+fake/fake_00034.png,fake,pasted_text_edit,Dr. Pranav Pillai,TNMC-22544,29/09/2026,Azithromycin 375mg; Codeine 60mg; Pantoprazole 30mg,TNMC-22544,29/09/2026,TNMC-22544,1,1,line 2: Omeprazole -> X. Cap. Codeine 60mg
+fake/fake_00052.png,fake,pasted_text_edit,Dr. Nikhil Singh,TNMC-57752,09/11/2026,Codeine 60mg; Alprazolam 0.25mg; Omeprazole 25mg,TNMC-57752,09/11/2026,TNMC-57752,1,1,line 1: Metformin -> X. Cap. Codeine 60mg
+fake/fake_00058.png,fake,pasted_text_edit,Dr. Reyansh Nair,DMC-15883,13/11/2026,Alprazolam 2mg; Amlodipine 2.5mg,DMC-15883,13/11/2026,DMC-15883,1,1,line 1: Omeprazole -> X. Tab. Alprazolam 2mg
